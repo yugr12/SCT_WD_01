@@ -1,0 +1,26 @@
+/* Custom styles */
+body {
+    font-family: 'Inter', sans-serif; /* cite: uploaded:landing page.html */
+    /* Dotted background pattern */
+    background-color: #f8f9fa; /* cite: uploaded:landing page.html */
+    background-image: radial-gradient(#d1d5db 1px, transparent 1px); /* cite: uploaded:landing page.html */
+    background-size: 24px 24px; /* cite: uploaded:landing page.html */
+    overflow-x: hidden; /* cite: uploaded:landing page.html */
+}
+/* Animation for floating elements */
+@keyframes float {
+    0% { transform: translateY(0px) rotate(-2deg); } /* cite: uploaded:landing page.html */
+    50% { transform: translateY(-10px) rotate(2deg); } /* cite: uploaded:landing page.html */
+    100% { transform: translateY(0px) rotate(-2deg); } /* cite: uploaded:landing page.html */
+}
+@keyframes float-reverse {
+    0% { transform: translateY(0px) rotate(2deg); } /* cite: uploaded:landing page.html */
+    50% { transform: translateY(-10px) rotate(-2deg); } /* cite: uploaded:landing page.html */
+    100% { transform: translateY(0px) rotate(2deg); } /* cite: uploaded:landing page.html */
+}
+.float-anim {
+    animation: float 6s ease-in-out infinite; /* cite: uploaded:landing page.html */
+}
+.float-anim-reverse {
+    animation: float-reverse 7s ease-in-out infinite; /* cite: uploaded:landing page.html */
+}
